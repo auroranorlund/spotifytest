@@ -1,7 +1,7 @@
 {
   "name": "outside",
   "version": "2.0.0",
-  "description": "Boilerplate for WDD 330 SleepOutside project",
+  "description": "Boilerplate for Aurora Norlund's WDD 330 final project",
   "main": "main.js",
   "scripts": {
     "start": "vite",
@@ -11,7 +11,7 @@
     "test": "jest",
     "preview": "vite preview"
   },
-  "author": "Shane Thompson",
+  "author": "Aurora Norlund",
   "license": "ISC",
   "devDependencies": {
     "eslint": "^8.56.0",
